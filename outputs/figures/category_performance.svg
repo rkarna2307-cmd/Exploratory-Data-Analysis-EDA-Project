@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#263238}.title{font-size:24px;font-weight:700}.label{font-size:12px}.axis{stroke:#90a4ae;stroke-width:1}.grid{stroke:#eceff1;stroke-width:1}</style>
+<text x="450.0" y="34" text-anchor="middle" class="title">Sales and Profit by Product Category</text>
+<rect x="151.0" y="105.0" width="28" height="300.0" rx="3" fill="#2563eb"/>
+<rect x="187.0" y="358.2" width="28" height="46.8" rx="3" fill="#f97316"/>
+<text x="175.0" y="435" text-anchor="middle" class="label">Electronics</text>
+<rect x="341.0" y="228.7" width="28" height="176.3" rx="3" fill="#2563eb"/>
+<rect x="377.0" y="367.0" width="28" height="38.0" rx="3" fill="#f97316"/>
+<text x="365.0" y="435" text-anchor="middle" class="label">Furniture</text>
+<rect x="531.0" y="316.0" width="28" height="89.0" rx="3" fill="#2563eb"/>
+<rect x="567.0" y="373.1" width="28" height="31.9" rx="3" fill="#f97316"/>
+<text x="555.0" y="435" text-anchor="middle" class="label">Clothing</text>
+<rect x="721.0" y="346.7" width="28" height="58.3" rx="3" fill="#2563eb"/>
+<rect x="757.0" y="387.3" width="28" height="17.7" rx="3" fill="#f97316"/>
+<text x="745.0" y="435" text-anchor="middle" class="label">Office Supplies</text>
+<line x1="80" y1="405" x2="840" y2="405" class="axis"/>
+<rect x="670" y="50" width="12" height="12" fill="#2563eb"/><text x="688" y="61" class="label">Sales</text>
+<rect x="740" y="50" width="12" height="12" fill="#f97316"/><text x="758" y="61" class="label">Profit</text>
+</svg>

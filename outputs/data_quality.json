@@ -1,0 +1,7 @@
+{
+  "raw_rows": 602,
+  "duplicate_rows_removed": 2,
+  "missing_values_before_cleaning": 8,
+  "clean_rows": 600,
+  "missing_values_after_cleaning": 0
+}

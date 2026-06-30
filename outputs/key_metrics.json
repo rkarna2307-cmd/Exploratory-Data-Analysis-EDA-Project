@@ -1,0 +1,14 @@
+{
+  "total_sales": 258845.6,
+  "total_profit": 55807.0,
+  "overall_profit_margin": 0.2156,
+  "average_order_value": 431.41,
+  "average_satisfaction": 4.06,
+  "top_sales_category": "Electronics",
+  "top_profit_category": "Electronics",
+  "top_sales_region": "South",
+  "best_sales_month": "2024-06",
+  "sales_profit_correlation": 0.822,
+  "discount_profit_margin_correlation": -0.553,
+  "units_sales_correlation": 0.384
+}

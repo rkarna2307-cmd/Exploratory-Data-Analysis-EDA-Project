@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#263238}.title{font-size:24px;font-weight:700}.label{font-size:12px}.axis{stroke:#90a4ae;stroke-width:1}.grid{stroke:#eceff1;stroke-width:1}</style>
+<text x="450.0" y="34" text-anchor="middle" class="title">Correlation Heatmap</text>
+<text x="290" y="160" text-anchor="end" class="label">units_sold</text>
+<rect x="300" y="120" width="66" height="66" fill="rgb(140,179,255)" stroke="#fff"/>
+<text x="333.0" y="157.0" text-anchor="middle" class="label">1.00</text>
+<rect x="366" y="120" width="66" height="66" fill="rgb(255,229,216)" stroke="#fff"/>
+<text x="399.0" y="157.0" text-anchor="middle" class="label">-0.06</text>
+<rect x="432" y="120" width="66" height="66" fill="rgb(255,232,220)" stroke="#fff"/>
+<text x="465.0" y="157.0" text-anchor="middle" class="label">-0.01</text>
+<rect x="498" y="120" width="66" height="66" fill="rgb(190,212,255)" stroke="#fff"/>
+<text x="531.0" y="157.0" text-anchor="middle" class="label">0.38</text>
+<rect x="564" y="120" width="66" height="66" fill="rgb(185,209,255)" stroke="#fff"/>
+<text x="597.0" y="157.0" text-anchor="middle" class="label">0.44</text>
+<rect x="630" y="120" width="66" height="66" fill="rgb(217,230,255)" stroke="#fff"/>
+<text x="663.0" y="157.0" text-anchor="middle" class="label">0.04</text>
+<rect x="696" y="120" width="66" height="66" fill="rgb(217,230,255)" stroke="#fff"/>
+<text x="729.0" y="157.0" text-anchor="middle" class="label">0.04</text>
+<text x="290" y="226" text-anchor="end" class="label">unit_price</text>
+<rect x="300" y="186" width="66" height="66" fill="rgb(255,229,216)" stroke="#fff"/>
+<text x="333.0" y="223.0" text-anchor="middle" class="label">-0.06</text>
+<rect x="366" y="186" width="66" height="66" fill="rgb(140,179,255)" stroke="#fff"/>
+<text x="399.0" y="223.0" text-anchor="middle" class="label">1.00</text>
+<rect x="432" y="186" width="66" height="66" fill="rgb(220,232,255)" stroke="#fff"/>
+<text x="465.0" y="223.0" text-anchor="middle" class="label">0.01</text>
+<rect x="498" y="186" width="66" height="66" fill="rgb(155,188,255)" stroke="#fff"/>
+<text x="531.0" y="223.0" text-anchor="middle" class="label">0.82</text>
+<rect x="564" y="186" width="66" height="66" fill="rgb(173,201,255)" stroke="#fff"/>
+<text x="597.0" y="223.0" text-anchor="middle" class="label">0.59</text>
+<rect x="630" y="186" width="66" height="66" fill="rgb(220,232,255)" stroke="#fff"/>
+<text x="663.0" y="223.0" text-anchor="middle" class="label">0.01</text>
+<rect x="696" y="186" width="66" height="66" fill="rgb(255,200,172)" stroke="#fff"/>
+<text x="729.0" y="223.0" text-anchor="middle" class="label">-0.60</text>
+<text x="290" y="292" text-anchor="end" class="label">discount</text>
+<rect x="300" y="252" width="66" height="66" fill="rgb(255,232,220)" stroke="#fff"/>
+<text x="333.0" y="289.0" text-anchor="middle" class="label">-0.01</text>
+<rect x="366" y="252" width="66" height="66" fill="rgb(220,232,255)" stroke="#fff"/>
+<text x="399.0" y="289.0" text-anchor="middle" class="label">0.01</text>
+<rect x="432" y="252" width="66" height="66" fill="rgb(140,179,255)" stroke="#fff"/>
+<text x="465.0" y="289.0" text-anchor="middle" class="label">1.00</text>
+<rect x="498" y="252" width="66" height="66" fill="rgb(255,229,216)" stroke="#fff"/>
+<text x="531.0" y="289.0" text-anchor="middle" class="label">-0.06</text>
+<rect x="564" y="252" width="66" height="66" fill="rgb(255,213,192)" stroke="#fff"/>
+<text x="597.0" y="289.0" text-anchor="middle" class="label">-0.35</text>
+<rect x="630" y="252" width="66" height="66" fill="rgb(255,220,203)" stroke="#fff"/>
+<text x="663.0" y="289.0" text-anchor="middle" class="label">-0.22</text>
+<rect x="696" y="252" width="66" height="66" fill="rgb(255,203,176)" stroke="#fff"/>
+<text x="729.0" y="289.0" text-anchor="middle" class="label">-0.55</text>
+<text x="290" y="358" text-anchor="end" class="label">sales</text>
+<rect x="300" y="318" width="66" height="66" fill="rgb(190,212,255)" stroke="#fff"/>
+<text x="333.0" y="355.0" text-anchor="middle" class="label">0.38</text>
+<rect x="366" y="318" width="66" height="66" fill="rgb(155,188,255)" stroke="#fff"/>
+<text x="399.0" y="355.0" text-anchor="middle" class="label">0.82</text>
+<rect x="432" y="318" width="66" height="66" fill="rgb(255,229,216)" stroke="#fff"/>
+<text x="465.0" y="355.0" text-anchor="middle" class="label">-0.06</text>
+<rect x="498" y="318" width="66" height="66" fill="rgb(140,179,255)" stroke="#fff"/>
+<text x="531.0" y="355.0" text-anchor="middle" class="label">1.00</text>
+<rect x="564" y="318" width="66" height="66" fill="rgb(155,188,255)" stroke="#fff"/>
+<text x="597.0" y="355.0" text-anchor="middle" class="label">0.82</text>
+<rect x="630" y="318" width="66" height="66" fill="rgb(218,230,255)" stroke="#fff"/>
+<text x="663.0" y="355.0" text-anchor="middle" class="label">0.03</text>
+<rect x="696" y="318" width="66" height="66" fill="rgb(255,208,184)" stroke="#fff"/>
+<text x="729.0" y="355.0" text-anchor="middle" class="label">-0.46</text>
+<text x="290" y="424" text-anchor="end" class="label">profit</text>
+<rect x="300" y="384" width="66" height="66" fill="rgb(185,209,255)" stroke="#fff"/>
+<text x="333.0" y="421.0" text-anchor="middle" class="label">0.44</text>
+<rect x="366" y="384" width="66" height="66" fill="rgb(173,201,255)" stroke="#fff"/>
+<text x="399.0" y="421.0" text-anchor="middle" class="label">0.59</text>
+<rect x="432" y="384" width="66" height="66" fill="rgb(255,213,192)" stroke="#fff"/>
+<text x="465.0" y="421.0" text-anchor="middle" class="label">-0.35</text>
+<rect x="498" y="384" width="66" height="66" fill="rgb(155,188,255)" stroke="#fff"/>
+<text x="531.0" y="421.0" text-anchor="middle" class="label">0.82</text>
+<rect x="564" y="384" width="66" height="66" fill="rgb(140,179,255)" stroke="#fff"/>
+<text x="597.0" y="421.0" text-anchor="middle" class="label">1.00</text>
+<rect x="630" y="384" width="66" height="66" fill="rgb(213,227,255)" stroke="#fff"/>
+<text x="663.0" y="421.0" text-anchor="middle" class="label">0.09</text>
+<rect x="696" y="384" width="66" height="66" fill="rgb(255,230,218)" stroke="#fff"/>
+<text x="729.0" y="421.0" text-anchor="middle" class="label">-0.04</text>
+<text x="290" y="490" text-anchor="end" class="label">satisfaction</text>
+<rect x="300" y="450" width="66" height="66" fill="rgb(217,230,255)" stroke="#fff"/>
+<text x="333.0" y="487.0" text-anchor="middle" class="label">0.04</text>
+<rect x="366" y="450" width="66" height="66" fill="rgb(220,232,255)" stroke="#fff"/>
+<text x="399.0" y="487.0" text-anchor="middle" class="label">0.01</text>
+<rect x="432" y="450" width="66" height="66" fill="rgb(255,220,203)" stroke="#fff"/>
+<text x="465.0" y="487.0" text-anchor="middle" class="label">-0.22</text>
+<rect x="498" y="450" width="66" height="66" fill="rgb(218,230,255)" stroke="#fff"/>
+<text x="531.0" y="487.0" text-anchor="middle" class="label">0.03</text>
+<rect x="564" y="450" width="66" height="66" fill="rgb(213,227,255)" stroke="#fff"/>
+<text x="597.0" y="487.0" text-anchor="middle" class="label">0.09</text>
+<rect x="630" y="450" width="66" height="66" fill="rgb(140,179,255)" stroke="#fff"/>
+<text x="663.0" y="487.0" text-anchor="middle" class="label">1.00</text>
+<rect x="696" y="450" width="66" height="66" fill="rgb(211,226,255)" stroke="#fff"/>
+<text x="729.0" y="487.0" text-anchor="middle" class="label">0.12</text>
+<text x="290" y="556" text-anchor="end" class="label">profit_margin</text>
+<rect x="300" y="516" width="66" height="66" fill="rgb(217,230,255)" stroke="#fff"/>
+<text x="333.0" y="553.0" text-anchor="middle" class="label">0.04</text>
+<rect x="366" y="516" width="66" height="66" fill="rgb(255,200,172)" stroke="#fff"/>
+<text x="399.0" y="553.0" text-anchor="middle" class="label">-0.60</text>
+<rect x="432" y="516" width="66" height="66" fill="rgb(255,203,176)" stroke="#fff"/>
+<text x="465.0" y="553.0" text-anchor="middle" class="label">-0.55</text>
+<rect x="498" y="516" width="66" height="66" fill="rgb(255,208,184)" stroke="#fff"/>
+<text x="531.0" y="553.0" text-anchor="middle" class="label">-0.46</text>
+<rect x="564" y="516" width="66" height="66" fill="rgb(255,230,218)" stroke="#fff"/>
+<text x="597.0" y="553.0" text-anchor="middle" class="label">-0.04</text>
+<rect x="630" y="516" width="66" height="66" fill="rgb(211,226,255)" stroke="#fff"/>
+<text x="663.0" y="553.0" text-anchor="middle" class="label">0.12</text>
+<rect x="696" y="516" width="66" height="66" fill="rgb(140,179,255)" stroke="#fff"/>
+<text x="729.0" y="553.0" text-anchor="middle" class="label">1.00</text>
+<text x="333.0" y="112" text-anchor="end" class="label" transform="rotate(-45 333.0 112)">units_sold</text>
+<text x="399.0" y="112" text-anchor="end" class="label" transform="rotate(-45 399.0 112)">unit_price</text>
+<text x="465.0" y="112" text-anchor="end" class="label" transform="rotate(-45 465.0 112)">discount</text>
+<text x="531.0" y="112" text-anchor="end" class="label" transform="rotate(-45 531.0 112)">sales</text>
+<text x="597.0" y="112" text-anchor="end" class="label" transform="rotate(-45 597.0 112)">profit</text>
+<text x="663.0" y="112" text-anchor="end" class="label" transform="rotate(-45 663.0 112)">satisfaction</text>
+<text x="729.0" y="112" text-anchor="end" class="label" transform="rotate(-45 729.0 112)">profit_margin</text>
+</svg>
